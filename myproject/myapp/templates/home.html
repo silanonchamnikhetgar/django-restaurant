@@ -1,0 +1,22 @@
+{% extends 'basetemplate.html' %}
+{% load static %}
+
+{% block title %}หน้าหลัก - ร้านก๋วยเตี๋ยวต้มยำ{% endblock %}
+
+{% block content %}
+<div class="p-5 mb-4 bg-white rounded-3 shadow-sm text-center">
+
+    <div class="mb-5">
+        <img src="{% static 'images/02.jpg' %}"
+             alt="ข้าวกะเพรารวมมิตรไข่ดาวน่าทาน"
+             class="img-fluid rounded-4 shadow"
+             style="max-height: 400px; width: 100%; object-fit: cover;">
+    </div>
+    <h1 class="display-5 fw-bold text-primary">ยินดีต้อนรับสู่ ร้านก๋วยเตี๋ยวต้มยำ</h1>
+    <p class="lead mt-3">ยินดีต้อนรับสู่ร้านก๋วยเตี๋ยวต้มยำ น้ำซุปเข้มข้นเส้นนุ่ม</p>
+
+    <hr class="my-4">
+
+<a class="btn btn-primary btn-lg px-4" href="/product/" role="button">ดูเมนูสินค้าเลยครับ 🍛</a>
+</div>
+{% endblock %}

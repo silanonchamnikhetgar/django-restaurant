@@ -1,0 +1,42 @@
+{% extends 'basetemplate.html' %}
+{% load static %}
+{% block title %}เมนูสินค้า - ร้านกะเพรารวมมิตร{% endblock %}
+
+{% block content %}
+<h2 class="text-center fw-bold mb-5 text-dark">เมนูเด็ดของร้าน</h2>
+<div class="row row-cols-1 row-cols-md-3 g-4">
+    <!-- รายการที่ 1 -->
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <img src="{% static 'images/maxresdefault.jpg'%}" class="card-img-top" alt="ก๋วยเตี๋ยว" style="height: 200px; object-fit: cover;">
+            <div class="card-body text-center">
+                <h5 class="card-title fw-bold text-danger">ต้มยำไก่กรอบ</h5>
+                <p class="card-text text-muted">ไก่กรอบแซ่บซี๊ดจี๊ดถึงใจ ต้มยำมะนาวสดแท้ 100% เปรี้ยว เผ็ด ครบรสแบบไม่ต้องปรุงเพิ่ม!</p>
+                <span class="badge bg-success fs-6">ราคา 50 บาท</span>
+            </div>
+        </div>
+    </div>
+    <!-- รายการที่ 2 -->
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <img src="{% static 'images/003.jpg'%}" class="card-img-top" alt="ก๋วยเตี๋ยว" style="height: 200px; object-fit: cover;">
+            <div class="card-body text-center">
+                <h5 class="card-title fw-bold text-danger">ต้มยำกระดูกหมู</h5>
+                <p class="card-text text-muted">ต้มยำกระดูกหมูชิ้นโต ต้มเคี่ยวนานกว่า 4 ชั่วโมง เนื้อนุ่มร่อนละลายในปาก เคี้ยวฟินทุกคำ!</p>
+                <span class="badge bg-success fs-6">ราคา 50 บาท</span>
+            </div>
+        </div>
+    </div>
+    <!-- รายการที่ 3 -->
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <img src="{% static 'images/001.jpg'%}" class="card-img-top" alt="ก๋วยเตี๋ยว" style="height: 200px; object-fit: cover;">
+            <div class="card-body text-center">
+                <h5 class="card-title fw-bold text-danger">ต้มยำหมูกรอบ</h5>
+                <p class="card-text text-muted">ก๋วยเตี๋ยวต้มยำหมูกรอบ แซ่บทะลุพิกัด หมูกรอบกรุบกรอบ เคี้ยวเพลินในน้ำต้มยำสุดนัว</p>
+                <span class="badge bg-success fs-6">ราคา 60 บาท</span>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
